@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/44d93022-da36-4771-b832-f1f96
 3. Run the app:
    `npm run dev`
 # as-infinite-auto
+# as-infinite-auto
